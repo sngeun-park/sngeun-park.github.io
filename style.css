@@ -273,3 +273,18 @@ footer {
 .publication-category:first-of-type {
     margin-top: 0;
 }
+
+.pub-links {
+    display: inline;
+    margin-left: 6px;
+}
+
+.pub-links a {
+    color: inherit;
+    font-size: inherit;
+    text-decoration: none;
+}
+
+.pub-links a:hover {
+    text-decoration: underline;
+}
